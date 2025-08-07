@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891288363526",
+    "project_id": "fluttercrud-66aae",
+    "storage_bucket": "fluttercrud-66aae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891288363526:android:601d99e2e9a062ac7fd987",
+        "android_client_info": {
+          "package_name": "com.example.pizza_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnG6IJOmuIVs9VD79XuaeAJf1z5l4zeD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
